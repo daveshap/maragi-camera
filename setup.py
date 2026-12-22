@@ -21,6 +21,6 @@ setup(name='maragi-camera',
       author='David Shapiro',
       author_email='daveshap37@gmail.com',
       install_requires=['opencv-python',],
-      license='MIT',
+      license='LicenseRef-MITNC-1.0',
       packages=['maragi-camera'],
       zip_safe=False)
